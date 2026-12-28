@@ -1,4 +1,4 @@
-# Datenschutz für die SortFennec Beta 6
+# Datenschutz für die SortFennec Beta 7
 
 Verantwortlich ist Pascal Ebersbach, Ebersbach Media, Panoramaweg 14, 77955 Ettenheim, Deutschland. Kontakt: [support@ebersbach-media.de](mailto:support@ebersbach-media.de).
 
@@ -15,3 +15,7 @@ Wenn du uns per E-Mail kontaktierst, verarbeiten wir deine Kontaktangaben und Na
 ## Deine Rechte
 
 Du kannst Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung verlangen. Je nach Rechtsgrundlage kannst du widersprechen oder Datenübertragbarkeit verlangen. Du hast ein Beschwerderecht bei einer Datenschutzaufsichtsbehörde. Für Anfragen nutze die oben genannte Kontaktadresse.
+
+## Freiwillige Unterstützung
+
+Erst nach deiner Bestätigung öffnet die App [Ko-fi](https://ko-fi.com/zephirx) in deinem Browser. Dabei erhält Ko-fi unter anderem deine IP-Adresse. Die Zahlung erfolgt extern. SortFennec verarbeitet keine Zahlungsdaten. Es gelten die [Datenschutzhinweise von Ko-fi](https://ko-fi.com/privacy).
