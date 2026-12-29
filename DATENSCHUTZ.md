@@ -1,10 +1,12 @@
-# Datenschutz für die SortFennec Beta 7
+# Datenschutz für die SortFennec Beta 8
 
 Verantwortlich ist Pascal Ebersbach, Ebersbach Media, Panoramaweg 14, 77955 Ettenheim, Deutschland. Kontakt: [support@ebersbach-media.de](mailto:support@ebersbach-media.de).
 
 ## Daten auf deinem Gerät
 
 SortFennec liest lokale Steam-Bibliotheksdaten, um deine Spiele zu gruppieren. Dazu gehören App-IDs, Sammlungsmitgliedschaften und verfügbare Spielzeit. Beim optionalen Import ändert SortFennec lokale Steam-Dateien und legt Sicherungen im lokalen Benutzerprofil ab. Diese können Profildaten und Sammlungen enthalten. Einstellungen, Sicherungen, Regeln und gespeicherte Listen verbleiben auf deinem Gerät. Exporte werden am von dir gewählten Ort gespeichert. SortFennec erhebt keine Telemetrie und benötigt keine Steam-Zugangsdaten.
+
+Zur Profilauswahl liest es Profilnummer, Anzeigename und das zuletzt angemeldete Konto aus der lokalen Datei loginusers.vdf; Anmeldenamen und Passwörter wertet es nicht aus. Import-Sicherungen liegen unter %LOCALAPPDATA%\ShelfPilotPrivate32, Einstellungen und gespeicherte Listen unter %LOCALAPPDATA%\ShelfPilotFree. Sie bleiben erhalten, bis du sie löschst.
 
 ## GitHub und Support
 
